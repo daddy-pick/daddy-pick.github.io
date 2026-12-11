@@ -4,7 +4,7 @@
 
 | 채널 | 주소 | 상품 |
 |---|---|---|
-| 아빠의 영수증 (알리) | https://hswstar83.github.io/daddy-links/ali/ | 155개 |
+| 아빠의 영수증 (알리) | https://hswstar83.github.io/daddy-links/ali/ | 156개 |
 | 아빠의로켓템 (쿠팡) | https://hswstar83.github.io/daddy-links/coupang/ | 48개 |
 | 채널 선택 | https://hswstar83.github.io/daddy-links/ | — |
 
@@ -14,7 +14,7 @@
 index.html            채널 선택 화면
 ali/index.html        「아빠의 영수증」 번호 검색 · 구매 링크
 coupang/index.html    「아빠의로켓템」 번호 검색 · 구매 링크
-data/ali.json         알리 상품 데이터 (155개)
+data/ali.json         알리 상품 데이터 (156개)
 data/coupang.json     쿠팡 상품 데이터 (48개)
 img/ali/…             상품 이미지 (상품별 1장, 480px JPEG)
 img/coupang/…
