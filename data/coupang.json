@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "n": 68,
@@ -131,7 +131,8 @@
    "img": "img/coupang/jodVuGWULs.jpg",
    "buy": "https://link.coupang.com/a/jodVuGWULs",
    "code": "jodVuGWULs",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/J9dHC5uzOHA"
   },
   {
    "n": 55,
