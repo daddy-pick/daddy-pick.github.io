@@ -156,7 +156,7 @@
       var badge = it.n ? '<span class="no">'+it.n+'</span>' : '<span class="no new">NEW</span>';
       html += '<li><a class="row" href="'+esc(it.buy)+'" target="_blank" rel="noopener sponsored">'
         + badge
-        + '<img src="../'+esc(it.img)+'" alt="'+esc(it.title)+'" loading="lazy" decoding="async">'
+        + '<img src="../'+esc(it.img)+'" alt="" loading="lazy" decoding="async">'
         + '<div class="t"><div class="name">'+esc(it.title)+'</div>'+priceHtml(it.price)+'</div>'
         + '<span class="go">사러가기</span></a></li>';
     }
