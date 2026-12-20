@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "items": [
   {
    "n": 68,
@@ -559,7 +559,9 @@
    "img": "img/coupang/qmuycx.jpg",
    "buy": "https://link.coupang.com/a/iDcIPsfVTg",
    "code": "qmuycx",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/x0zGQo8jLOc",
+   "updated": "2026-12-21"
   },
   {
    "n": 14,
