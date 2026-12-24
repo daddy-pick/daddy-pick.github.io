@@ -1,8 +1,18 @@
 {
  "channel": "ali",
  "name": "아빠의 영수증",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
+  {
+   "n": 166,
+   "title": "접이식 가죽 소지품 트레이",
+   "full": "북유럽 스타일 접이식 가죽 트레이 (모서리 스냅 버튼 · 책상·현관 소지품 정리)",
+   "price": "₩3,860",
+   "img": "img/ali/166.jpg",
+   "buy": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvmvR57S69fGyn8Tt4pCtmLccxQz3g0L1ZKu00BPwYOT3BF4QZOqRqMDB0Dy2oKOFRJAmo5SU0yMAFf8X0JopkC8VDf4yfUAk8CUKhWSsjQ7n7uwUdorKmeUtDzcvtiI1eRE2JabKQDZ6P73k0wX5oNr3h181WNFRr4iLbbdvZ2f4qz1DcNx5BN9m9HCHY4MKV7e2uoL4cu5yU2oyAMIo2HZPT8DLoYsZYCDemXlVXlePdRdovMnIuvqq3kndJCnrHbUFW45tOZHktAhp0q5KmRRI000RWbgFAOhnOhBKJSUNl9HEd7rQpbaGPnhsjvESpUBpnJMGgfK9cjgAIoyRiFjWJs1nzN1aQAwzKDyGFgn2Irl1gofx5UGlrq6PMgFsuMLZSQlOdwluN03NPxkUD4oYTWM3Bk5k2YJVVw4L3mCu2h8X5Vy23j5a3YUcuJZXzqf2kw0tLcFyQJXasoanH8DhekyUONNbjPTAvI9xWBVrCcTYOINyyLdVotft3VGqrJeQgMQBuyrrlpZsK8K7pMvCnQWOREFFjPRjA13lgoTokmKtnwFBfKat0XM2itK2YK6GlK1AlbVWDqQAY3TOmUtIdt8r9QQtyThgluUvyyn1HPxGJ1EaH7yDDBSm5uChhNMCgpcvx33WVkkp9fFV6rZSIWnkqEPWzKIE3C9PxJ40kwwSidpATWYxOl3symmTXD59zkVUALyjn0WBPlrcNrLiNhx194K5wcsUggTkDYOr",
+   "code": "166",
+   "status": "scheduled"
+  },
   {
    "n": 165,
    "title": "양면 식기 세척 스폰지",
