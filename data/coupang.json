@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "items": [
   {
    "n": 88,
@@ -31,7 +31,9 @@
    "img": "img/coupang/jEe9tddJ7Y.jpg",
    "buy": "https://link.coupang.com/a/jEe9tddJ7Y",
    "code": "jEe9tddJ7Y",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/Syxu_DP-n08",
+   "updated": "2026-12-25"
   },
   {
    "n": 85,
