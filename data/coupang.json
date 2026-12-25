@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "n": 88,
@@ -11,7 +11,9 @@
    "img": "img/coupang/jEfbejRp24.jpg",
    "buy": "https://link.coupang.com/a/jEfbejRp24",
    "code": "jEfbejRp24",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/0cjp__WQsM4",
+   "updated": "2026-12-26"
   },
   {
    "n": 87,
