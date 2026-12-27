@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "n": 88,
@@ -145,7 +145,9 @@
    "img": "img/coupang/jEeY7bnsGW.jpg",
    "buy": "https://link.coupang.com/a/jEeY7bnsGW",
    "code": "jEeY7bnsGW",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/ediydiX_ANA",
+   "updated": "2026-12-28"
   },
   {
    "n": 74,
