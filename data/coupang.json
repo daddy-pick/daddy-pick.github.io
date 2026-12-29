@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "items": [
   {
    "n": 88,
@@ -267,11 +267,13 @@
    "n": 64,
    "title": "nimin 자동차 성에제거제 차량용 뿌리는 성에제거 스프레이 앞유리 김서림방지제 습기 눈제거제, 1개, 50",
    "full": "nimin 자동차 성에제거제 차량용 뿌리는 성에제거 스프레이 앞유리 김서림방지제 습기 눈제거제, 1개, 500ml",
-   "price": "",
+   "price": "9,900원",
    "img": "img/coupang/joel2ECSIu.jpg",
    "buy": "https://link.coupang.com/a/joel2ECSIu",
    "code": "joel2ECSIu",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/qsQM1JtKso0",
+   "updated": "2026-12-30"
   },
   {
    "n": 63,
