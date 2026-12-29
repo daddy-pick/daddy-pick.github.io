@@ -1,8 +1,18 @@
 {
  "channel": "ali",
  "name": "아빠의 영수증",
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "n": 169,
+   "title": "무선 모션 센서 LED 조명",
+   "full": "충전식 무선 모션 센서 LED 조명 (자석 부착 · 3색 빛 · USB-C 충전 · 옷장·책장·서랍)",
+   "price": "₩7,140",
+   "img": "img/ali/169.jpg",
+   "buy": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C28ss3sSlWs81sZDjt0B9xaIbVsr19P6CpyBaeSp97aNtb3y4u6Wk35hKlEMV5mEl3RGvRATZCUtHVX55sEha1nGddzBCjv7uoOEbRAl5elUALbg3W6HEub3nZwPtkF0flqWKMPiuI4dkZv3xoGptISV8Zyug5MiRVrwxVdHX7yF9yGieBjNHpcsChByEDkB27b8BvnYQLJ2Xfwe0z8yUgtF1ppKofzsjk88IYnPSIZSgjdO9ngxibmLudBVNx9ubjETMyy25ZesRN3w3YaTSUaVJBzj4rcvi2ltwTwT9RViBrBLl6UvlE5ygJQPADokVHtGFXzzJ4CW5QGRjLbwsWNdO69YqSU42tBRbPTC6Q2UsnhN0K1Y0u8BCW5R7CztsIGyiKrWLZRMxC3dGBwuHH5GitiwiA56SaeMeIMSny4Y7anr9YcTGUSqt8rvnKhiM5szlHgnLUajNqk2bzGvttGyrZ3egHMt4NfM6kQbqsSDF7ea2umTjte4wYHIm9uBOHNw7V6yzl5Cw0POS3ilP41OKFNqRREKKjSHk8qQIAWsjkxnw6ZWopZpI1VePiRZSydbZduY4lbtnA0x67CqvnMlK6Nj3QxMyJvryes58hlcVHCpgugP1ZbWoC3okCW46sFQz3ZMMvlL5PJs3NBK4V7CqIxsANvSZ1ySITqZz1mC5FQxWIAmMf2CODTseLIscZeu1tns44Xvpq",
+   "code": "169",
+   "status": "published"
+  },
   {
    "n": 168,
    "title": "2단 서랍 계란 보관함",
