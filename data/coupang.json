@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "n": 88,
@@ -233,11 +233,13 @@
    "n": 67,
    "title": "온열 마우스패드 가정용 사무실용 온도조절 발열 실리콘 데스크매트, 1개, 네이비",
    "full": "온열 마우스패드 가정용 사무실용 온도조절 발열 실리콘 데스크매트, 1개, 네이비",
-   "price": "",
+   "price": "20,500원",
    "img": "img/coupang/joevoqdXdA.jpg",
    "buy": "https://link.coupang.com/a/joevoqdXdA",
    "code": "joevoqdXdA",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/jUXJkWsijZY",
+   "updated": "2026-12-31"
   },
   {
    "n": 66,
