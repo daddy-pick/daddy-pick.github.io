@@ -1,8 +1,18 @@
 {
  "channel": "ali",
  "name": "아빠의 영수증",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "n": 171,
+   "title": "8in1 청소 키트",
+   "full": "8in1 멀티 청소 키트 (키보드 브러시 · 에어팟 청소 펜 · 키캡 뽑기 · 폰 거치대 변신)",
+   "price": "₩3,980",
+   "img": "img/ali/171.jpg",
+   "buy": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2TQOZlouqyScsy44Czv1b8D66Q5yGoVH2lhyvTyYEzi44Ur3NIQ3ld361CfhEmNKDiVAm7c5fulTMT1mJ0Ohy6EXL0SudhpDGqDq3emOJorn3jQycqTHT9ABN7Byr4obYr2m6Th1S53IoKeZRFBKuLcirrkTT2TIFEitX26I09qx5C6hiB8myFhVoZB11ekMi8Y64ujU5Yjbkw7tMaXOPJIzHtmGEXDjWNCyRtP5jrlbMphaTj8noXOeQ0DelaJUw5F87SbbRKqdo5idgYupu6d2KVgQxvfIu6A4JKR3byB0lPpaHt4yjJ7rNYgfMUBqS48CyLwjg2vJlduUcfQfW5Jmy4kuvRBv4iVz7bhxPKLKLDzUA9cJkHFu0A307bWUrOOqrjSAw4L6jAMcrmCVryaGElbkTxRL8jg6HZ3XhbcTo7AKPbxi4yLvSvvQEIw0JyZHQpC65SaJ20RRW1eVpIQQC0gR62kNhCEoNovSQAMK7K66XPaKNMHganqznnWpz7xRez8t53ItJUo5fSFHMWog832WmvoAHHixiEI1Qt6hEeL19fCMBESvraf0JZR4BqrjKb8e2fGTqM6s9v8OPclvwdbhguhQlZ2bXs8d7ARcqxy7fqXIQWwrNpW63XAS1vNfZgLGqbIhTHl60cT0Fc3WLsRH45GVwchNa5Zvn4uLYsJvsb6ywxDm8UyAylGXDTU3J1TuuE9v3",
+   "code": "171",
+   "status": "published"
+  },
   {
    "n": 170,
    "title": "틈새 청소 브러시",
