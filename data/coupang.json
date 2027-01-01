@@ -1,7 +1,7 @@
 {
  "channel": "coupang",
  "name": "아빠의로켓템",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "n": 88,
@@ -91,11 +91,13 @@
    "n": 80,
    "title": "시스맥스 올리오 책꽂이 3단, 화이트",
    "full": "시스맥스 올리오 책꽂이 3단, 화이트",
-   "price": "",
+   "price": "20,840원",
    "img": "img/coupang/jEe4eCo6z6.jpg",
    "buy": "https://link.coupang.com/a/jEe4eCo6z6",
    "code": "jEe4eCo6z6",
-   "status": "ready"
+   "status": "published",
+   "yt": "https://youtube.com/shorts/aP5lrBw1C7s",
+   "updated": "2027-01-02"
   },
   {
    "n": 79,
